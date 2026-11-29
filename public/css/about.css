@@ -216,3 +216,28 @@
     .mv-section { grid-template-columns: 1fr; }
     .hero-side, .hero-main { padding: 40px 28px; }
 }
+
+/* ===== Dark mode support =====
+   The nav toggle (home.js) adds .dark-mode to <body>.
+   Override the page variables so the whole About page follows. */
+body.dark-mode {
+    --brown:        #d19460;   /* lighter accent so it pops on dark bg */
+    --brown-dark:   #e0a877;
+    --brown-darker: #f0dcc2;
+    --cream:        #171310;   /* page background */
+    --beige:        #241c15;   /* right hero panel */
+    --ink:          #f3ece4;   /* main text */
+    --ink-soft:     #c9b8a3;   /* secondary text */
+    --white:        #261f1a;   /* cards */
+}
+
+body.dark-mode .about-hero,
+body.dark-mode .mv-card,
+body.dark-mode .team-card {
+    box-shadow: 0 4px 14px rgba(0, 0, 0, .45);
+}
+
+body.dark-mode .avatar {
+    background: var(--brown);
+    color: #171310;
+}
